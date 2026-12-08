@@ -7,7 +7,7 @@ require (
 	charm.land/bubbletea/v2 v2.2.0
 	charm.land/lipgloss/v2 v2.1.1
 	github.com/avelino/slugify v0.0.0-20180501145920-855f152bd774
-	github.com/charmbracelet/glamour v1.0.0
+	github.com/charmbracelet/glamour v1.0.1
 	github.com/charmbracelet/x/ansi v0.12.0
 	github.com/dustin/go-humanize v1.1.0
 	github.com/go-playground/validator/v10 v10.30.6
